@@ -362,8 +362,11 @@ footer .wrap { display: flex; flex-direction: column; gap: 6px; }
 </div>
 
 <script>
+// Passerelle d'inscription (Cloudflare Worker → systeme.io) et lien de la chaîne WhatsApp du live.
+var INSCRIPTION = 'https://bsm-inscription.contact-bsmacademy.workers.dev/';
+var WHATSAPP = '';
 // Date du live (heure de Paris). À changer en un seul endroit.
-var LIVE = new Date('2026-12-06T20:00:00+01:00');
+var LIVE = new Date('2026-12-20T20:00:00+01:00');
 function pad(n) { return String(Math.max(0, n)).padStart(2, '0'); }
 function tick() {
   var s = Math.max(0, Math.floor((LIVE - Date.now()) / 1000));
@@ -383,8 +386,17 @@ document.getElementById('inscription').addEventListener('submit', function (e) {
   var p = document.getElementById('prenom').value.trim(), m = document.getElementById('email').value.trim(), w = document.getElementById('whatsapp').value.trim();
   var msg = document.getElementById('msg');
   if (!p || m.indexOf('@') < 1 || w.length < 6) { msg.textContent = 'Remplis ton prénom, un e-mail valide et ton numéro WhatsApp.'; return; }
-  msg.className = 'done';
-  msg.textContent = 'C\'est réservé, ' + p + ' ! Tu reçois le lien du live sur WhatsApp. (Aperçu : sur la vraie page, l\'inscription part vers l\'outil d\'e-mailing.)';
+  var btn = this.querySelector('button[type=submit]'); btn.disabled = true;
+  msg.className = ''; msg.textContent = 'Inscription en cours…';
+  fetch(INSCRIPTION, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ prenom: p, email: m, whatsapp: w }) })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function () {
+      if (window.fbq) fbq('track', 'Lead');
+      msg.className = 'done';
+      msg.textContent = 'C\'est réservé, ' + p + ' ! Rejoins maintenant la chaîne WhatsApp du live…';
+      if (WHATSAPP) setTimeout(function () { window.location.href = WHATSAPP; }, 1200);
+    })
+    .catch(function () { btn.disabled = false; msg.className = ''; msg.textContent = 'Oups, ça n\'a pas marché. Réessaie dans un instant.'; });
 });
 </script>
 
