@@ -69,6 +69,14 @@ h1 { font-size: clamp(38px, 7.4vw, 78px); max-width: 16ch; }
 .btn2 { border: 1px solid var(--line); background: #0E120E; color: var(--text); border-radius: 10px; padding: 11px 16px; font: 600 15px var(--f-body); cursor: pointer; text-decoration: none; }
 .btn2:hover { border-color: var(--glow); }
 footer { border-top: 1px solid var(--line); padding-block: 22px; color: var(--muted); font-size: 12px; text-align: center; }
+.cta { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; max-width: 560px; border-radius: 14px; padding: 18px 20px; text-decoration: none; box-shadow: 0 10px 40px rgba(37,211,102,.35); transition: transform .15s; }
+.cta .t { font-family: var(--f-display); font-size: clamp(22px, 5.6vw, 30px); text-transform: uppercase; letter-spacing: .03em; line-height: 1.1; }
+.cta .s { font-family: var(--f-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .8; }
+.count { display: flex; gap: 10px; justify-content: center; }
+.count div { background: #0E120E; border: 1px solid var(--line); border-radius: 10px; padding: 10px 6px; min-width: 64px; }
+.count b { font-family: var(--f-display); font-weight: 400; font-size: clamp(30px, 8vw, 44px); color: var(--glow); display: block; line-height: 1; font-variant-numeric: tabular-nums; }
+.count span { font-family: var(--f-mono); font-size: 10px; color: var(--muted); letter-spacing: .12em; }
+.quand span { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -83,7 +91,7 @@ footer { border-top: 1px solid var(--line); padding-block: 22px; color: var(--mu
   <section class="etape">
     <span class="num mono">Étape 2</span>
     <h2>Note le rendez-vous</h2>
-    <div class="quand">Dimanche 20 décembre · 20 h</div>
+    <div class="quand"><span>Dimanche 20 décembre</span> <span>· 20 h</span></div>
     <p>Heure de Paris · en direct · gratuit</p>
     <div class="count" aria-label="Temps restant avant le live"><div><b class="js-d">00</b><span>JOURS</span></div><div><b class="js-h">00</b><span>HEURES</span></div><div><b class="js-m">00</b><span>MIN</span></div><div><b class="js-s">00</b><span>SEC</span></div></div>
     <div class="btns"><a class="btn2" id="gcal" target="_blank" rel="noopener">📅 Google Agenda</a><button class="btn2" id="ics">🍏 Apple / Outlook</button></div>
