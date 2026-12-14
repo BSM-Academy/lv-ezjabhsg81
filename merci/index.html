@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dernière étape · Live BSM Agents IA</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root {
+  --bg: #090B09;
+  --bg-2: #111511;
+  --card: #151A15;
+  --line: #263026;
+  --text: #EEF3EC;
+  --muted: #9AA796;
+  --sage: #9DB89A;
+  --glow: #B6E3AE;
+  --live: #FF4D4F;
+  --f-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --f-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--f-body); font-size: 17px; line-height: 1.55;
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2 { font-family: var(--f-display); font-weight: 400; text-transform: uppercase; line-height: 1.02; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+.hl { color: var(--glow); text-shadow: 0 0 28px rgba(182,227,174,.45); }
+.mono { font-family: var(--f-mono); text-transform: uppercase; letter-spacing: .12em; font-size: 12px; }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(9,11,9,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 21; background: #090B09; }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; flex-wrap: wrap; }
+.brand { font-family: var(--f-display); font-size: 22px; letter-spacing: .04em; }
+.brand b { color: var(--glow); font-weight: 400; }
+.live-tag { display: flex; align-items: center; gap: 8px; color: var(--muted); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 4px rgba(255,77,79,.22); animation: pulse 1.4s ease-in-out infinite; flex: none; }
+@keyframes pulse { 50% { opacity: .3; } }
+.pill { border: 1px solid rgba(182,227,174,.45); color: var(--glow); border-radius: 999px; padding: 7px 14px; background: rgba(157,184,154,.08); }
+.cta { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; max-width: 560px; border: 0; cursor: pointer; text-decoration: none;
+.cta:hover { transform: translateY(-2px); }
+.cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.cta .t { font-family: var(--f-display); font-size: clamp(22px, 3.4vw, 30px); text-transform: uppercase; letter-spacing: .03em; }
+.cta .s { font-family: var(--f-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .8; }
+.count { display: flex; gap: 10px; justify-content: center; }
+.count div { min-width: 70px; text-align: center; }
+.count b { font-family: var(--f-display); font-weight: 400; font-size: clamp(34px, 6vw, 52px); color: var(--glow); font-variant-numeric: tabular-nums; display: block; line-height: 1; }
+.count span { font-family: var(--f-mono); font-size: 11px; color: var(--muted); letter-spacing: .12em; }
+}
+@media (prefers-reduced-motion: reduce) { .dot, .task.run .ck { animation: none; } .cta { transition: none; } html { scroll-behavior: auto; } }
+main { padding-block: 34px 60px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center; }
+.alerte { background: rgba(255,77,79,.12); border: 1px solid rgba(255,77,79,.45); color: #FFD7D7; border-radius: 10px; padding: 10px 16px; font-weight: 600; font-size: 15px; }
+.prog { width: 100%; max-width: 560px; }
+.prog .rail { height: 10px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); overflow: hidden; }
+.prog .rail i { display: block; height: 100%; width: 90%; background: var(--glow); box-shadow: 0 0 18px rgba(182,227,174,.6); }
+.prog .lab { display: flex; justify-content: space-between; margin-top: 6px; color: var(--muted); }
+h1 { font-size: clamp(38px, 7.4vw, 78px); max-width: 16ch; }
+.lead { color: #D7DED4; max-width: 52ch; font-size: 18px; margin: 0; }
+.wa { background: #25D366; color: #06240F; }
+.wa .t { color: #06240F; }
+.etape { width: 100%; max-width: 680px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.etape .num { color: var(--glow); }
+.etape h2 { font-size: clamp(26px, 4.4vw, 36px); }
+.etape p { margin: 0; color: var(--muted); }
+.quand { font-family: var(--f-display); text-transform: uppercase; font-size: clamp(26px, 5vw, 40px); color: var(--glow); line-height: 1.05; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.btn2 { border: 1px solid var(--line); background: #0E120E; color: var(--text); border-radius: 10px; padding: 11px 16px; font: 600 15px var(--f-body); cursor: pointer; text-decoration: none; }
+.btn2:hover { border-color: var(--glow); }
+footer { border-top: 1px solid var(--line); padding-block: 22px; color: var(--muted); font-size: 12px; text-align: center; }
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><div class="brand">BSM <b>ACADEMY</b></div><div class="live-tag mono"><span class="dot"></span>Live gratuit · dimanche 20 h</div></div></header>
+<main class="wrap">
+  <div class="alerte">⚠️ Ne ferme pas cette page : ton inscription n'est pas encore terminée</div>
+  <div class="prog"><div class="rail"><i></i></div><div class="lab mono"><span>Inscription</span><span>90 %</span></div></div>
+  <h1><span id="bravo">C'est presque bon</span>, <span class="hl">dernière étape</span></h1>
+  <p class="lead">Rejoins la chaîne WhatsApp du live. C'est là que je t'envoie <b>le lien pour te connecter dimanche</b> et le rappel juste avant de commencer. Sans elle, tu risques de rater le lien.</p>
+  <a class="cta wa" id="wa" href="#" target="_blank" rel="noopener"><span class="t">Rejoindre la chaîne WhatsApp</span><span class="s">Étape 1 · 10 secondes</span></a>
+
+  <section class="etape">
+    <span class="num mono">Étape 2</span>
+    <h2>Note le rendez-vous</h2>
+    <div class="quand">Dimanche 20 décembre · 20 h</div>
+    <p>Heure de Paris · en direct · gratuit</p>
+    <div class="count" aria-label="Temps restant avant le live"><div><b class="js-d">00</b><span>JOURS</span></div><div><b class="js-h">00</b><span>HEURES</span></div><div><b class="js-m">00</b><span>MIN</span></div><div><b class="js-s">00</b><span>SEC</span></div></div>
+    <div class="btns"><a class="btn2" id="gcal" target="_blank" rel="noopener">📅 Google Agenda</a><button class="btn2" id="ics">🍏 Apple / Outlook</button></div>
+  </section>
+
+  <section class="etape">
+    <span class="num mono">Étape 3</span>
+    <h2>Viens avec un ami</h2>
+    <p>Tu connais quelqu'un qui veut lancer sa boutique e-commerce ? Envoie-lui le lien du live, c'est gratuit.</p>
+    <div class="btns"><a class="btn2" id="partage" target="_blank" rel="noopener">💬 Envoyer sur WhatsApp</a><button class="btn2" id="copie">🔗 Copier le lien</button></div>
+  </section>
+</main>
+<footer>© 2026 BSM Academy · Ce site ne fait pas partie de Facebook ni de Meta.</footer>
+<script>
+var WHATSAPP = 'https://whatsapp.com/channel/0029VbFBH6GDzgT6Jfxe1V15';
+var LIVE = new Date('2026-12-20T20:00:00+01:00'), FIN = new Date(LIVE.getTime() + 90 * 60000);
+var PAGE = 'https://live.bsm-academy.com/';
+var TITRE = 'Live BSM Academy : lance ta boutique e-commerce avec une équipe d\'agents IA';
+var DETAILS = 'Le lien de connexion arrive sur la chaîne WhatsApp du live : ' + WHATSAPP;
+document.getElementById('wa').href = WHATSAPP;
+var p = new URLSearchParams(location.search).get('p');
+if (p) document.getElementById('bravo').textContent = 'Bravo ' + p.slice(0, 30);
+function pad(n) { return String(Math.max(0, n)).padStart(2, '0'); }
+function tick() {
+  var s = Math.max(0, Math.floor((LIVE - Date.now()) / 1000));
+  document.querySelector('.js-d').textContent = pad(Math.floor(s / 86400));
+  document.querySelector('.js-h').textContent = pad(Math.floor(s % 86400 / 3600));
+  document.querySelector('.js-m').textContent = pad(Math.floor(s % 3600 / 60));
+  document.querySelector('.js-s').textContent = pad(s % 60);
+}
+tick(); setInterval(tick, 1000);
+function z(d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); }
+document.getElementById('gcal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(TITRE) + '&dates=' + z(LIVE) + '/' + z(FIN) + '&details=' + encodeURIComponent(DETAILS);
+document.getElementById('ics').addEventListener('click', function () {
+  var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//BSM Academy//Live//FR', 'BEGIN:VEVENT', 'UID:live-20-12@bsm-academy.com', 'DTSTAMP:' + z(new Date()), 'DTSTART:' + z(LIVE), 'DTEND:' + z(FIN), 'SUMMARY:' + TITRE, 'DESCRIPTION:' + DETAILS, 'BEGIN:VALARM', 'TRIGGER:-PT15M', 'ACTION:DISPLAY', 'DESCRIPTION:Le live commence dans 15 min', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'live-bsm-academy.ics'; a.click();
+});
+document.getElementById('partage').href = 'https://wa.me/?text=' + encodeURIComponent('Regarde, live gratuit dimanche 20 h sur l\'e-commerce avec des agents IA : ' + PAGE);
+document.getElementById('copie').addEventListener('click', function () { var b = this; navigator.clipboard.writeText(PAGE).then(function () { b.textContent = '✓ Lien copié'; }); });
+</script>
+</body>
+</html>

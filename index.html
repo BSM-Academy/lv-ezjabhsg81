@@ -393,8 +393,8 @@ document.getElementById('inscription').addEventListener('submit', function (e) {
     .then(function () {
       if (window.fbq) fbq('track', 'Lead');
       msg.className = 'done';
-      msg.textContent = 'C\'est réservé, ' + p + ' ! Rejoins maintenant la chaîne WhatsApp du live…';
-      if (WHATSAPP) setTimeout(function () { window.location.href = WHATSAPP; }, 1200);
+      msg.textContent = 'C\'est réservé, ' + p + ' !';
+      setTimeout(function () { window.location.href = 'merci/?p=' + encodeURIComponent(p); }, 600);
     })
     .catch(function () { btn.disabled = false; msg.className = ''; msg.textContent = 'Oups, ça n\'a pas marché. Réessaie dans un instant.'; });
 });
