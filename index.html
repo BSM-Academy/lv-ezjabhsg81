@@ -204,11 +204,10 @@ footer .wrap { display: flex; flex-direction: column; gap: 6px; }
 .proof img { width: 100%; aspect-ratio: 1179 / 2096; object-fit: cover; border-bottom: 1px solid var(--line); }
 .proof .num { font-family: var(--f-display); font-size: 28px; color: var(--glow); line-height: 1; padding: 10px 16px 0; }
 .proof p { color: #D7DED4; font-size: 15px; padding: 0 16px; }
-.bubbles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 40px; }
-.bubble { margin: 0; background: #12301F; border: 1px solid #1F4A31; border-radius: 16px 16px 16px 4px; padding: 16px 18px; }
-.bubble blockquote { margin: 0; color: #E8F2E6; font-size: 16px; line-height: 1.45; }
-.bubble figcaption { margin-top: 10px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-@media (max-width: 900px) { .proofs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bubbles { grid-template-columns: 1fr; } }
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 40px; }
+.shots a { display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
+.shots img { display: block; width: 100%; aspect-ratio: 1179 / 2096; object-fit: cover; }
+@media (max-width: 900px) { .proofs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .shots { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } }
 </style>
 <!-- Meta Pixel BSM Webinaire -->
 <script>
@@ -268,10 +267,10 @@ fbq('track','PageView');
         <div class="hot"><span class="y">Et maintenant</span><p>J'ai arrêté de tout faire seul. J'ai monté une équipe qui travaille jour et nuit, et qui ne coûte presque rien.</p><p class="quote">Une équipe <span class="hl">d'agents IA</span>.</p></div>
       </div>
     </div>
-    <div class="bubbles">
-      <figure class="bubble"><blockquote>« Le batch que j'ai créé solo performe bien. Ça fait du bien de voir que je fais pas du mauvais taff. »</blockquote><figcaption>Élève BSM · septembre 2026</figcaption></figure>
-      <figure class="bubble"><blockquote>« Pas 5 mais 6k dayyy !!! Rectification : 7k dayyy »</blockquote><figcaption>Élève BSM · septembre 2026</figcaption></figure>
-      <figure class="bubble"><blockquote>« Depuis le lancement du produit, go chercher les 300k avant la fin du mois inshaa Allah »</blockquote><figcaption>Élève BSM · octobre 2026</figcaption></figure>
+    <div class="shots">
+      <a href="img/eleve-036.jpg" target="_blank" rel="noopener"><img src="img/eleve-036.jpg" alt="Message d'un élève BSM : premier jour à 4 000 €" loading="lazy"></a>
+      <a href="img/eleve-032.jpg" target="_blank" rel="noopener"><img src="img/eleve-032.jpg" alt="Message d'un élève BSM : 1 700 €/jour avec un ROAS solide" loading="lazy"></a>
+      <a href="img/eleve-029.jpg" target="_blank" rel="noopener"><img src="img/eleve-029.jpg" alt="Message d'un élève BSM : phase de testing validée" loading="lazy"></a>
     </div>
   </div>
 </section>
@@ -335,7 +334,7 @@ fbq('track','PageView');
       <a class="proof" href="img/eleve-042.jpg" target="_blank" rel="noopener"><img src="img/eleve-042.jpg" alt="Capture des résultats d'un élève BSM : + 200 000 €" loading="lazy"><span class="num">+ 200 000 €</span><p>de chiffre d'affaires en 2 mois, 3 mois après ses débuts</p></a>
       <a class="proof" href="img/eleve-034.jpg" target="_blank" rel="noopener"><img src="img/eleve-034.jpg" alt="Capture des résultats d'un élève BSM : 3 500 €/jour" loading="lazy"><span class="num">3 500 €/jour</span><p>2 mois après ses débuts, à son 3e test</p></a>
       <a class="proof" href="img/eleve-033.jpg" target="_blank" rel="noopener"><img src="img/eleve-033.jpg" alt="Capture des résultats d'un élève BSM : 2 000 €/jour" loading="lazy"><span class="num">2 000 €/jour</span><p>son premier jour à 2 000 €</p></a>
-      <a class="proof" href="img/eleve-031.jpg" target="_blank" rel="noopener"><img src="img/eleve-031.jpg" alt="Capture des résultats d'un élève BSM : 1 000 €/jour" loading="lazy"><span class="num">1 000 €/jour</span><p>quelques semaines après ses débuts</p></a>
+      <a class="proof" href="img/eleve-041.jpg" target="_blank" rel="noopener"><img src="img/eleve-041.jpg" alt="Capture des résultats d'un élève BSM : 1 000 €/jour" loading="lazy"><span class="num">1 000 €/jour</span><p>son premier palier à 1 000 €/jour</p></a>
     </div>
     <p class="note" style="margin-top:14px">Captures envoyées par mes élèves en 2026. Résultats individuels, non garantis.</p>
   </div>
