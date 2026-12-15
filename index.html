@@ -197,6 +197,18 @@ footer .wrap { display: flex; flex-direction: column; gap: 6px; }
 @media (max-width: 900px) { .secrets { grid-template-columns: repeat(2, minmax(0, 1fr)); } .results { grid-template-columns: repeat(2, minmax(0, 1fr)); } .host { grid-template-columns: 1fr; } .portrait { max-width: 260px; margin: 0 auto; } }
 @media (max-width: 560px) { section { padding-block: 48px; } .secrets { grid-template-columns: 1fr; } .thumb { grid-template-columns: 1fr; } .thumb .panel { display: none; } .count div { min-width: 56px; } .live-tag .long { display: none; } }
 @media (prefers-reduced-motion: reduce) { .dot, .task.run .ck { animation: none; } .cta { transition: none; } html { scroll-behavior: auto; } }
+.story-photos.one { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+.story-photos.one img { margin-top: 0 !important; }
+.proofs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 36px; text-align: left; }
+.proof { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; gap: 6px; padding-bottom: 16px; color: inherit; text-decoration: none; }
+.proof img { width: 100%; aspect-ratio: 1179 / 2096; object-fit: cover; border-bottom: 1px solid var(--line); }
+.proof .num { font-family: var(--f-display); font-size: 28px; color: var(--glow); line-height: 1; padding: 10px 16px 0; }
+.proof p { color: #D7DED4; font-size: 15px; padding: 0 16px; }
+.bubbles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 40px; }
+.bubble { margin: 0; background: #12301F; border: 1px solid #1F4A31; border-radius: 16px 16px 16px 4px; padding: 16px 18px; }
+.bubble blockquote { margin: 0; color: #E8F2E6; font-size: 16px; line-height: 1.45; }
+.bubble figcaption { margin-top: 10px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 900px) { .proofs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bubbles { grid-template-columns: 1fr; } }
 </style>
 <!-- Meta Pixel BSM Webinaire -->
 <script>
@@ -248,13 +260,18 @@ fbq('track','PageView');
   <div class="wrap">
     <div class="center"><span class="mono" style="color:var(--muted)">Mon histoire</span><h2 style="margin-top:8px">J'ai commencé <span class="hl">exactement comme toi</span></h2></div>
     <div class="story">
-      <div class="story-photos"><img src="img/jaouad-bras-croises.jpg" alt="Jaouad, bras croisés"><img src="img/jaouad-dubai-terrasse.jpg" alt="Jaouad travaille sur une terrasse à Dubaï"></div>
+      <div class="story-photos one"><img src="img/jaouad-coucher-soleil.jpg" alt="Jaouad au bord de la mer au coucher du soleil"></div>
       <div class="steps-story">
         <div><span class="y">2020</span><p>Je lance ma première boutique. Pas de méthode, pas de plan. Je teste, je perds de l'argent, je recommence.</p></div>
-        <div class="hot"><span class="y">Le déclic</span><p>Je comprends une chose : il ne faut pas deviner ce que les gens veulent, il faut <b>copier ce qui vend déjà</b>. Premier jour à 1 000 €. Depuis 2020, <b>plusieurs millions d'euros</b> générés.</p></div>
-        <div><span class="y">Aujourd'hui</span><p>Je vis à Dubaï avec ma famille, je pilote plusieurs marques en Europe et j'accompagne des élèves qui font jusqu'à 7 000 € par jour.</p></div>
+        <div class="hot"><span class="y">Le déclic</span><p>Après des mois d'échecs, ma boutique fait <b>1 000 € en une journée</b>. Ce jour-là, j'ai compris que c'était possible, même pour moi.</p></div>
+        <div><span class="y">Aujourd'hui</span><p>Je vis à Dubaï avec ma famille. Je fais tourner mes marques e-commerce en Europe et j'accompagne mes élèves pour lancer, puis faire grandir leur business.</p></div>
         <div class="hot"><span class="y">Et maintenant</span><p>J'ai arrêté de tout faire seul. J'ai monté une équipe qui travaille jour et nuit, et qui ne coûte presque rien.</p><p class="quote">Une équipe <span class="hl">d'agents IA</span>.</p></div>
       </div>
+    </div>
+    <div class="bubbles">
+      <figure class="bubble"><blockquote>« Le batch que j'ai créé solo performe bien. Ça fait du bien de voir que je fais pas du mauvais taff. »</blockquote><figcaption>Élève BSM · septembre 2026</figcaption></figure>
+      <figure class="bubble"><blockquote>« Pas 5 mais 6k dayyy !!! Rectification : 7k dayyy »</blockquote><figcaption>Élève BSM · septembre 2026</figcaption></figure>
+      <figure class="bubble"><blockquote>« Depuis le lancement du produit, go chercher les 300k avant la fin du mois inshaa Allah »</blockquote><figcaption>Élève BSM · octobre 2026</figcaption></figure>
     </div>
   </div>
 </section>
@@ -271,7 +288,7 @@ fbq('track','PageView');
       <div class="secret"><div class="vis">
         <svg viewBox="0 0 100 70" fill="none" stroke="#B6E3AE" stroke-width="3"><rect x="10" y="6" width="80" height="56" rx="6" fill="#151A15"/><path d="M10 18h80"/><rect x="18" y="26" width="28" height="28" rx="3" fill="#0E120E"/><path d="M54 30h28M54 40h22M54 50h16"/></svg>
         <span class="num">02</span></div>
-        <p class="txt">La méthode pour trouver un produit qui <b>se vend déjà tout seul</b>, avant de dépenser 1 € en pub</p></div>
+        <p class="txt">La méthode pour trouver un <b>produit à fort potentiel</b>, avant de dépenser 1 € en pub</p></div>
       <div class="secret"><div class="vis">
         <svg viewBox="0 0 100 70" fill="none" stroke="#B6E3AE" stroke-width="3"><rect x="8" y="8" width="84" height="54" rx="6" fill="#151A15"/><path d="M20 50V40M34 50V32M48 50V24M62 50V18M76 50V12" stroke-linecap="round"/></svg>
         <span class="num">03</span></div>
@@ -312,27 +329,28 @@ fbq('track','PageView');
   <div class="wrap center">
     <span class="mono" style="color:var(--muted)">Ils ont appliqué la méthode</span>
     <h2 style="margin-top:8px">Les résultats de <span class="hl">mes élèves</span></h2>
-    <div class="results" style="text-align:left">
-      <div class="res"><span class="stars">★★★★★</span><span class="num">+ 300 000 €</span><p>de chiffre d'affaires générés en appliquant la méthode.</p><span class="who">Élève BSM</span></div>
-      <div class="res"><span class="stars">★★★★★</span><span class="num">+ 7 000 €/jour</span><p>de chiffre d'affaires sur sa boutique, étape par étape.</p><span class="who">Élève BSM</span></div>
-      <div class="res"><span class="stars">★★★★★</span><span class="num">50 000 €</span><p>de chiffre d'affaires avec le produit trouvé pendant l'accompagnement.</p><span class="who">Élève BSM</span></div>
-      <div class="res"><span class="stars">★★★★★</span><span class="num">1 000 €/jour</span><p>de chiffre d'affaires après quelques tests, en partant de zéro.</p><span class="who">Élève BSM</span></div>
+    <div class="proofs">
+      <a class="proof" href="img/eleve-040.jpg" target="_blank" rel="noopener"><img src="img/eleve-040.jpg" alt="Capture des résultats d'un élève BSM : 7 600 €" loading="lazy"><span class="num">7 600 €</span><p>en 24 h, et 7 000 €/jour stables sur Meta Ads</p></a>
+      <a class="proof" href="img/eleve-038.jpg" target="_blank" rel="noopener"><img src="img/eleve-038.jpg" alt="Capture des résultats d'un élève BSM : 7 000 €/jour" loading="lazy"><span class="num">7 000 €/jour</span><p>nouveau record dans l'accompagnement</p></a>
+      <a class="proof" href="img/eleve-042.jpg" target="_blank" rel="noopener"><img src="img/eleve-042.jpg" alt="Capture des résultats d'un élève BSM : + 200 000 €" loading="lazy"><span class="num">+ 200 000 €</span><p>de chiffre d'affaires en 2 mois, 3 mois après ses débuts</p></a>
+      <a class="proof" href="img/eleve-034.jpg" target="_blank" rel="noopener"><img src="img/eleve-034.jpg" alt="Capture des résultats d'un élève BSM : 3 500 €/jour" loading="lazy"><span class="num">3 500 €/jour</span><p>2 mois après ses débuts, à son 3e test</p></a>
+      <a class="proof" href="img/eleve-033.jpg" target="_blank" rel="noopener"><img src="img/eleve-033.jpg" alt="Capture des résultats d'un élève BSM : 2 000 €/jour" loading="lazy"><span class="num">2 000 €/jour</span><p>son premier jour à 2 000 €</p></a>
+      <a class="proof" href="img/eleve-031.jpg" target="_blank" rel="noopener"><img src="img/eleve-031.jpg" alt="Capture des résultats d'un élève BSM : 1 000 €/jour" loading="lazy"><span class="num">1 000 €/jour</span><p>quelques semaines après ses débuts</p></a>
     </div>
-    <p class="note" style="margin-top:14px">Résultats individuels, non garantis.</p>
+    <p class="note" style="margin-top:14px">Captures envoyées par mes élèves en 2026. Résultats individuels, non garantis.</p>
   </div>
 </section>
 
 <section style="border-top:1px solid var(--line)">
   <div class="wrap">
-    <div class="center"><span class="mono" style="color:var(--muted)">Animé par</span><h2 style="margin-top:8px"><span class="hl">Jaouad</span></h2></div>
+    <div class="center"><span class="mono" style="color:var(--muted)">Animé par Jaouad</span><h2 style="margin-top:8px">Qui <span class="hl">suis-je ?</span></h2></div>
     <div class="host">
       <img class="portrait" src="img/jaouad-macbook.jpg" alt="Jaouad" style="object-fit:cover;object-position:50% 20%;width:100%">
       <div>
-        <p>Jaouad est e-commerçant depuis 2020. Depuis Dubaï, il pilote plusieurs marques en Europe et a généré <b>plusieurs millions d'euros de chiffre d'affaires</b>.</p>
-        <p>Avec BSM Academy, il accompagne des débutants jusqu'à leurs premières journées à plusieurs milliers d'euros. Aujourd'hui, il fait tourner ses boutiques avec une <b>équipe d'agents IA</b>, et c'est ce qu'il te montre pendant ce live.</p>
+        <p>Je fais de l'e-commerce depuis 2020. Depuis Dubaï, je pilote mes marques en Europe et j'accompagne des débutants avec <b>BSM Academy</b>.</p>
+        <p>Aujourd'hui, je fais tourner mes boutiques avec une <b>équipe d'agents IA</b>, et c'est ce que je te montre pendant ce live.</p>
         <div class="kpis">
-          <div><b>2020</b><span>en e-commerce</span></div>
-          <div><b>Millions €</b><span>générés depuis 2020</span></div>
+          <div><b>2020</b><span>mes débuts en e-commerce</span></div>
           <div><b>+ 7 k€/j</b><span>record d'un élève</span></div>
           <div><b>+ 300 k€</b><span>pour un élève</span></div>
         </div>
