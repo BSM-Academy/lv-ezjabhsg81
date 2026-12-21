@@ -93,8 +93,8 @@ fbq('track','PageView');
   <div class="alerte">⚠️ Ne ferme pas cette page : ton inscription n'est pas encore terminée</div>
   <div class="prog"><div class="rail"><i></i></div><div class="lab mono"><span>Inscription</span><span>90 %</span></div></div>
   <h1><span id="bravo">C'est presque bon</span>, <span class="hl">dernière étape</span></h1>
-  <p class="lead">Rejoins la chaîne WhatsApp du live. C'est là que je t'envoie <b>le lien pour te connecter dimanche</b> et le rappel juste avant de commencer. Sans elle, tu risques de rater le lien.</p>
-  <a class="cta wa" id="wa" href="#" target="_blank" rel="noopener"><span class="t">Rejoindre la chaîne WhatsApp</span><span class="s">Étape 1 · 10 secondes</span></a>
+  <p class="lead">Rejoins la communauté WhatsApp du live. C'est là que je t'envoie <b>le lien pour te connecter dimanche</b> et le rappel juste avant de commencer. Sans elle, tu risques de rater le lien.</p>
+  <a class="cta wa" id="wa" href="#" target="_blank" rel="noopener"><span class="t">Rejoindre la communauté WhatsApp</span><span class="s">Étape 1 · 10 secondes</span></a>
 
   <section class="etape">
     <span class="num mono">Étape 2</span>
@@ -114,11 +114,11 @@ fbq('track','PageView');
 </main>
 <footer>© 2026 BSM Academy · Ce site ne fait pas partie de Facebook ni de Meta.</footer>
 <script>
-var WHATSAPP = 'https://whatsapp.com/channel/0029VbFBH6GDzgT6Jfxe1V15';
+var WHATSAPP = 'https://chat.whatsapp.com/DYSKLI1rH07JtdKK0Hht8Z';
 var LIVE = new Date('2026-12-27T20:00:00+01:00'), FIN = new Date(LIVE.getTime() + 90 * 60000);
 var PAGE = 'https://live.bsm-academy.com/';
 var TITRE = 'Live BSM Academy : lance ta boutique e-commerce avec une équipe d\'agents IA';
-var DETAILS = 'Le lien de connexion arrive sur la chaîne WhatsApp du live : ' + WHATSAPP;
+var DETAILS = 'Le lien de connexion arrive dans la communauté WhatsApp du live : ' + WHATSAPP;
 document.getElementById('wa').href = WHATSAPP;
 var p = new URLSearchParams(location.search).get('p');
 if (p) document.getElementById('bravo').textContent = 'Bravo ' + p.slice(0, 30);
