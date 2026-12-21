@@ -99,7 +99,7 @@ fbq('track','PageView');
   <section class="etape">
     <span class="num mono">Étape 2</span>
     <h2>Note le rendez-vous</h2>
-    <div class="quand"><span>Dimanche 20 décembre</span> <span>· 20 h</span></div>
+    <div class="quand"><span>Dimanche 27 décembre</span> <span>· 20 h</span></div>
     <p>Heure de Paris · en direct · gratuit</p>
     <div class="count" aria-label="Temps restant avant le live"><div><b class="js-d">00</b><span>JOURS</span></div><div><b class="js-h">00</b><span>HEURES</span></div><div><b class="js-m">00</b><span>MIN</span></div><div><b class="js-s">00</b><span>SEC</span></div></div>
     <div class="btns"><a class="btn2" id="gcal" target="_blank" rel="noopener">📅 Google Agenda</a><button class="btn2" id="ics">🍏 Apple / Outlook</button></div>
@@ -115,7 +115,7 @@ fbq('track','PageView');
 <footer>© 2026 BSM Academy · Ce site ne fait pas partie de Facebook ni de Meta.</footer>
 <script>
 var WHATSAPP = 'https://whatsapp.com/channel/0029VbFBH6GDzgT6Jfxe1V15';
-var LIVE = new Date('2026-12-20T20:00:00+01:00'), FIN = new Date(LIVE.getTime() + 90 * 60000);
+var LIVE = new Date('2026-12-27T20:00:00+01:00'), FIN = new Date(LIVE.getTime() + 90 * 60000);
 var PAGE = 'https://live.bsm-academy.com/';
 var TITRE = 'Live BSM Academy : lance ta boutique e-commerce avec une équipe d\'agents IA';
 var DETAILS = 'Le lien de connexion arrive sur la chaîne WhatsApp du live : ' + WHATSAPP;
@@ -134,7 +134,7 @@ tick(); setInterval(tick, 1000);
 function z(d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); }
 document.getElementById('gcal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(TITRE) + '&dates=' + z(LIVE) + '/' + z(FIN) + '&details=' + encodeURIComponent(DETAILS);
 document.getElementById('ics').addEventListener('click', function () {
-  var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//BSM Academy//Live//FR', 'BEGIN:VEVENT', 'UID:live-20-12@bsm-academy.com', 'DTSTAMP:' + z(new Date()), 'DTSTART:' + z(LIVE), 'DTEND:' + z(FIN), 'SUMMARY:' + TITRE, 'DESCRIPTION:' + DETAILS, 'BEGIN:VALARM', 'TRIGGER:-PT15M', 'ACTION:DISPLAY', 'DESCRIPTION:Le live commence dans 15 min', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//BSM Academy//Live//FR', 'BEGIN:VEVENT', 'UID:live-27-12@bsm-academy.com', 'DTSTAMP:' + z(new Date()), 'DTSTART:' + z(LIVE), 'DTEND:' + z(FIN), 'SUMMARY:' + TITRE, 'DESCRIPTION:' + DETAILS, 'BEGIN:VALARM', 'TRIGGER:-PT15M', 'ACTION:DISPLAY', 'DESCRIPTION:Le live commence dans 15 min', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
   var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'live-bsm-academy.ics'; a.click();
 });
 document.getElementById('partage').href = 'https://wa.me/?text=' + encodeURIComponent('Regarde, live gratuit dimanche 20 h sur l\'e-commerce avec des agents IA : ' + PAGE);
